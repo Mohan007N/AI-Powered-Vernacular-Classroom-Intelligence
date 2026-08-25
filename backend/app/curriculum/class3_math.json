@@ -1,0 +1,182 @@
+{
+  "curriculum_version": "NIPUN-Bharat-Grade3-Math-v1.0",
+  "grade": 3,
+  "subject": "Mathematics",
+  "concepts": [
+    {
+      "concept_id": "addition",
+      "name": "Addition with Regrouping (Carry-over)",
+      "description": "Combining 2-digit and 3-digit quantities using place value and carrying over from ones to tens and tens to hundreds.",
+      "prerequisites": ["single_digit_addition", "place_value_ones_tens"],
+      "common_misconceptions": [
+        "forgetting_carry_over",
+        "adding_left_to_right_without_regrouping",
+        "aligning_numbers_incorrectly"
+      ],
+      "difficulty_levels": {
+        "beginner": "2-digit addition without carry (e.g., 23 + 14)",
+        "guided": "2-digit addition with carry in ones (e.g., 28 + 15)",
+        "standard": "3-digit addition with carry (e.g., 147 + 238)",
+        "application": "Word problem involving total items with carry"
+      },
+      "example_questions": [
+        {
+          "question": "What is 47 + 38?",
+          "expected_answer": "85",
+          "rubric": "Correctly add ones 7+8=15, carry 1 to tens, add tens 1+4+3=8. Total 85."
+        }
+      ]
+    },
+    {
+      "concept_id": "subtraction",
+      "name": "Subtraction with Borrowing (Regrouping)",
+      "description": "Subtracting 2-digit and 3-digit numbers requiring borrowing from tens or hundreds place.",
+      "prerequisites": ["addition", "place_value_ones_tens"],
+      "common_misconceptions": [
+        "subtracting_smaller_from_larger_regardless_of_position",
+        "forgetting_to_reduce_borrowed_digit",
+        "confusing_zero_in_subtraction"
+      ],
+      "difficulty_levels": {
+        "beginner": "2-digit subtraction without borrowing (e.g., 45 - 23)",
+        "guided": "2-digit subtraction with single borrow (e.g., 52 - 27)",
+        "standard": "3-digit subtraction across zeros (e.g., 304 - 158)",
+        "application": "Word problem involving difference or change remaining"
+      },
+      "example_questions": [
+        {
+          "question": "What is 52 - 27?",
+          "expected_answer": "25",
+          "rubric": "Borrow 1 ten (making 12 ones), 12-7=5; 4 tens - 2 tens = 2 tens. Result is 25."
+        }
+      ]
+    },
+    {
+      "concept_id": "multiplication",
+      "name": "Multiplication as Repeated Addition & Equal Groups",
+      "description": "Understanding multiplication as counting equal groups or repeatedly adding the same number (e.g., 3 × 4 = 4 + 4 + 4 = 12).",
+      "prerequisites": ["addition", "skip_counting"],
+      "common_misconceptions": [
+        "treating_multiplication_as_direct_addition_of_operands",
+        "confusing_multiplier_and_multiplicand_as_addends",
+        "incorrect_grouping_count",
+        "rote_memorization_without_grouping_understanding"
+      ],
+      "difficulty_levels": {
+        "beginner": "Equal groups visual identification (e.g., 2 groups of 3 = 6)",
+        "guided": "Single digit multiplication (e.g., 3 × 4 = 12)",
+        "standard": "Multiplication tables up to 10 × 10",
+        "application": "Word problem: 4 baskets with 5 mangoes each"
+      },
+      "example_questions": [
+        {
+          "question": "What is 3 × 4?",
+          "expected_answer": "12",
+          "rubric": "3 groups of 4 or 4 + 4 + 4 = 12. NOT 3 + 4 = 7."
+        },
+        {
+          "question": "If a farmer puts 5 mangoes in each of 4 baskets, how many mangoes in total?",
+          "expected_answer": "20",
+          "rubric": "4 × 5 = 20 mangoes."
+        }
+      ]
+    },
+    {
+      "concept_id": "division",
+      "name": "Division as Fair Sharing & Equal Distribution",
+      "description": "Distributing a total collection into equal parts or groups without remainder or with simple remainders.",
+      "prerequisites": ["subtraction", "multiplication", "equal_grouping"],
+      "common_misconceptions": [
+        "equal_grouping_misconception",
+        "confusing_dividend_and_divisor",
+        "subtracting_divisor_only_once",
+        "ignoring_remainders_or_unequal_shares"
+      ],
+      "difficulty_levels": {
+        "beginner": "Sharing items equally among 2 or 3 people (e.g., 6 ÷ 2)",
+        "guided": "Division fact within tables (e.g., 12 ÷ 3 = 4)",
+        "standard": "Division with 2-digit dividend (e.g., 36 ÷ 4 = 9)",
+        "application": "Fair sharing story problem: 15 pencils among 5 students"
+      },
+      "example_questions": [
+        {
+          "question": "What is 12 ÷ 3?",
+          "expected_answer": "4",
+          "rubric": "Sharing 12 into 3 equal groups gives 4 in each group. (3 × 4 = 12)."
+        }
+      ]
+    },
+    {
+      "concept_id": "fractions",
+      "name": "Unit Fractions & Parts of a Whole (1/2, 1/3, 1/4)",
+      "description": "Recognizing and writing fractions representing equal parts of an undivided object or set of objects (half, one-third, one-quarter).",
+      "prerequisites": ["division", "equal_parts"],
+      "common_misconceptions": [
+        "treating_numerator_and_denominator_as_independent_whole_numbers",
+        "believing_larger_denominator_means_larger_piece",
+        "dividing_whole_into_unequal_parts_and_calling_it_fraction"
+      ],
+      "difficulty_levels": {
+        "beginner": "Visual half (1/2) and quarter (1/4) of a circle/roti",
+        "guided": "Writing fraction for shaded region (e.g. 1 out of 4 is 1/4)",
+        "standard": "Comparing unit fractions (1/2 > 1/4)",
+        "application": "Sharing a chapati equally among 4 friends"
+      },
+      "example_questions": [
+        {
+          "question": "If a chapati is cut into 4 equal slices and Ravi eats 1 slice, what fraction did he eat?",
+          "expected_answer": "1/4",
+          "rubric": "1 part out of 4 equal parts is 1/4."
+        }
+      ]
+    },
+    {
+      "concept_id": "place_value",
+      "name": "Place Value (Hundreds, Tens, Ones)",
+      "description": "Understanding that the value of each digit depends on its position in a 3-digit number.",
+      "prerequisites": ["counting_to_1000"],
+      "common_misconceptions": [
+        "confusing_digit_face_value_with_place_value",
+        "writing_expanded_form_as_digits_concatenated (e.g. 300+40+5 as 300405)",
+        "ignoring_zero_as_placeholder"
+      ],
+      "difficulty_levels": {
+        "beginner": "Identify tens and ones in 2-digit numbers",
+        "guided": "Place value in 3-digit number (e.g. In 452, value of 5 is 50)",
+        "standard": "Writing expanded form (384 = 300 + 80 + 4)",
+        "application": "Forming largest and smallest 3-digit numbers using given digits"
+      },
+      "example_questions": [
+        {
+          "question": "In the number 358, what is the place value of digit 5?",
+          "expected_answer": "50 (or 5 Tens)",
+          "rubric": "5 is in the tens column, so its value is 5 × 10 = 50."
+        }
+      ]
+    },
+    {
+      "concept_id": "basic_geometry",
+      "name": "2D Shapes & Spatial Understanding",
+      "description": "Identifying basic 2D geometric shapes (square, rectangle, triangle, circle) and their properties (sides, vertices, edges).",
+      "prerequisites": ["spatial_orientation"],
+      "common_misconceptions": [
+        "thinking_a_rotated_square_is_no_longer_a_square",
+        "confusing_sides_and_corners",
+        "confusing_perimeter_boundary_with_area"
+      ],
+      "difficulty_levels": {
+        "beginner": "Identifying shapes in everyday objects",
+        "guided": "Counting sides and corners of a triangle or rectangle",
+        "standard": "Differentiating between square and rectangle properties",
+        "application": "Tangram puzzle shape combination"
+      },
+      "example_questions": [
+        {
+          "question": "How many corners (vertices) does a triangle have?",
+          "expected_answer": "3",
+          "rubric": "A triangle has 3 sides and 3 corners/vertices."
+        }
+      ]
+    }
+  ]
+}
